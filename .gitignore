@@ -1,0 +1,77 @@
+##############################
+# MATLAB / Simulink
+##############################
+
+# Backup e auto-save
+*.asv
+*.autosave
+
+# Cache Simulink
+slprj/
+sccprj/
+*.slxc
+
+# File temporanei / compilati
+*.mex*
+*.obj
+*.o
+*.a
+*.dll
+*.so
+
+# Checkpoint e lock
+*.log
+*.tmp
+*.bak
+
+##############################
+# SolidWorks
+##############################
+
+# File di backup (~ = copia temporanea di SW)
+*~$*
+*.sldprt~
+*.sldasm~
+*.slddrw~
+
+# File temporanei e cache
+*.sldworks_autosave.*
+*.swp
+
+# Cartelle di cache PDM/Workgroup
+*_SolidWorksMateReferences.sldxml
+*_SwBackupPart*
+*_SwBackupAsm*
+*_SwBackupDrw*
+
+##############################
+# Office / Misc
+##############################
+
+# File temporanei MS Office
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# File di sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+##############################
+# IDE / Editor vari
+##############################
+
+# MATLAB project settings
+*.prj
+
+# VS Code / JetBrains
+.vscode/
+.idea/
+*.code-workspace
+
+# Python env (se usato per script ausiliari)
+__pycache__/
+*.pyc
+.env/
+venv/

@@ -1,0 +1,34 @@
+# File MATLAB da trattare come testo (gestione LF/CRLF sicura)
+*.m     text eol=lf
+*.md    text eol=lf
+*.xml   text eol=lf
+*.gitignore text eol=lf
+
+# File binari MATLAB/Simulink (mai toccarli con conversioni o merge automatici)
+*.mlx   binary
+*.mat   binary
+*.fig   binary
+*.mlapp binary
+*.mdl   binary
+*.slx   binary
+*.mdlp  binary
+*.slxp  binary
+*.sldd  binary
+*.p     binary
+
+# File MEX (compilati) come binari
+*.mexa64   binary
+*.mexmaci64 binary
+*.mexmaca64 binary
+*.mexw64   binary
+
+# Altri file binari comuni
+*.asv   binary
+*.step  binary
+*.stl   binary
+*.jpg   binary
+*.png   binary
+*.pdf   binary
+*.xlsx  binary
+*.docx  binary
+*.pptx  binary
