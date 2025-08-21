@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="08/21/25||13:19:01" using="Simscape Multibody Link Version 7.4" from="SolidWorks 33.3.0"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="removerBlade" uid="removerBlade" version="113">
+<AssemblyFile name="removerBlade.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="remover_blade-1" uid="remover_blade-1" entityUid="remover_blade*:*Default">
+<Transform>
+<Rotation>-1 0 0 0 1 0 0 -2.2204460492503136e-16 -1</Rotation>
+<Translation>0.050000000000000003 0 0.078</Translation>
+</Transform>
+</Instance>
+<Instance name="remover_bladeSupport-1" uid="remover_bladeSupport-1" grounded="true" entityUid="remover_bladeSupport*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Coincident name="Coincident1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>remover_bladeSupport-1</Uid>
+</InstancePath>
+<Position>0.080000000000000002 0 0.080000000000000002</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>remover_blade-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 -2.2204460492503136e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident4">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>remover_bladeSupport-1</Uid>
+</InstancePath>
+<Position>0.029999999999999999 0 0.078</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>remover_blade-1</Uid>
+</InstancePath>
+<Position>0.02 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident5">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>remover_bladeSupport-1</Uid>
+</InstancePath>
+<Position>0.050000000000000003 0 0.078</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>remover_blade-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1.224646799147353e-16 2.2204460492503136e-16 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="remover_blade" uid="remover_blade*:*Default" version="148">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="remover_blade.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.047929489846781193</Mass>
+<CenterOfMass>0.0029911089301635349 0.049774120218498176 0.0010624624078365687</CenterOfMass>
+<Inertia>2.2278982957091853e-05 6.6887297845743176e-06 2.8917624317702737e-05 -7.8261833303276606e-08 -1.5136278188730383e-07 1.7555427236665671e-06</Inertia>
+</MassProperties>
+<GeometryFile name="remover_blade_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="remover_bladeSupport" uid="remover_bladeSupport*:*Default" version="117">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="remover_bladeSupport.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.12740000000000004</Mass>
+<CenterOfMass>0.040000000000000001 0.01 0.039824568288854001</CenterOfMass>
+<Inertia>7.1676762434589228e-05 0.00013567676243458925 7.249333333333336e-05 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="remover_bladeSupport_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>

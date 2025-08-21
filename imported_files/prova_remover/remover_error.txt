@@ -1,0 +1,28 @@
+Constrained Instances: 'Rail Structure-1', 'Rail plate-1'
+Constraint Name: Coincidente24
+Error Details: Constrained components are not resolved. Resolve components and try again. The constraint has been ignored.
+---------------------------------------------------------------------------------
+Constrained Instances: 'Rail Structure-1', 'Rail Structure-1', 'Rail plate-1', 'Rail plate-1'
+Constraint Name: Largura18
+Error Details: Constraint is not supported. The constraint has been ignored.
+---------------------------------------------------------------------------------
+Constrained Instances: 'Rail plate-1', 'Rail Structure-1'
+Constraint Name: Distância1
+Error Details: Constrained components are not resolved. Resolve components and try again. The constraint has been ignored.
+---------------------------------------------------------------------------------
+Constrained Instances: 'Platform bracket-1', 'Platform bracket-1', 'Rail Structure-1', 'Rail Structure-1'
+Constraint Name: Largura19
+Error Details: Constraint is not supported. The constraint has been ignored.
+---------------------------------------------------------------------------------
+Constrained Instances: 'Rail Structure-1', 'remover_base-1'
+Constraint Name: Coincident7
+Error Details: Constrained components are not resolved. Resolve components and try again. The constraint has been ignored.
+---------------------------------------------------------------------------------
+Constrained Instances: 'Rail Structure-1', 'remover_base-1'
+Constraint Name: Parallel1
+Error Details: Constrained components are not resolved. Resolve components and try again. The constraint has been ignored.
+---------------------------------------------------------------------------------
+Constrained Instances: 'Rail Structure-1', 'remover_base-1'
+Constraint Name: Concentric4
+Error Details: Constrained components are not resolved. Resolve components and try again. The constraint has been ignored.
+---------------------------------------------------------------------------------

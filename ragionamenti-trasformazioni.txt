@@ -1,0 +1,57 @@
+transform origine - sollevatore:
+-481.37 + 26
+-455.88 +45.51
+731
+
+transform soll - lid
+-143.87
+490.82
+350.87
+
+
+
+
+smiData.RigidTransform(27).translation
+
+ 
+
+
+[199,249.55,139.5]  
+
+[199,-118.82,139.5]
+
+
+
+
+distanza origine - plate1: 235.23
+voglio che plate1 stia appoggiato su superficie a 270
+quindi plate1 deve stare a 270-235.25 mm
+
+grip point dista 306.9 mm da ref plate
+ref plate dista 78.676 da plate1
+--> quindi grip point dista 306.9-78.676=228.224 da plate1
+quindi grip_point deve andare a 350-235.25+228.224
+
+
+
+
+wp_buco_platform (from origine remover): [0,11.04,270] mm
+what about plate1? 
+beh x,y dovrebbero essere queste mentre z dovrebbe essere esattamente quella a cui sta mo (anche rispetto all'origine di remover perché sta sul piano del tavolo)
+
+
+the overall height of build plate assemly is 75.2 so to move in fornt of aligner move down 120 mm from platform' surface
+
+
+
+
+
+distance from aligner'origin to its highest point: [30.8 5.33 47.14]
+so i guess that grip point should go exactly there, at 75.2+47.14=122.34
+
+
+
+voglio flickare la mascherina, quindi ruoto il gripper di 15 gradi con fulcro a 150 mm
+in x cambia un pinga
+in y -(150-150*cos(15))
+in z -150*sin(15)

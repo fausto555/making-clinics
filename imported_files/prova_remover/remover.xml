@@ -1,0 +1,668 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="08/16/25||12:26:50" using="Simscape Multibody Link Version 7.4" from="SolidWorks 33.3.0"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="remover" uid="remover" version="706">
+<AssemblyFile name="remover.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="Rail plate-1" uid="Rail plate-1" entityUid="Rail plate*:*Valor predeterminado">
+<Transform>
+<Rotation>1 2.2687374106771662e-16 1.8318679906315083e-15 1.8318679906315083e-15 1.7082348202247039e-16 -1 -2.2687374106771682e-16 0.99999999999999989 1.7082348202246998e-16</Rotation>
+<Translation>-0.046450000000001941 0.12325740096755189 0.45000000000000029</Translation>
+</Transform>
+</Instance>
+<Instance name="remover_base-1" uid="remover_base-1" grounded="true" entityUid="remover_base*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Rail_Structure_remover-1" uid="Rail_Structure_remover-1" entityUid="Rail_Structure_remover*:*Valor predeterminado">
+<Transform>
+<Rotation>1 2.2687374106771652e-16 0 0 1.7082348202247044e-16 -1 -2.2687374106771652e-16 1 1.7082348202247047e-16</Rotation>
+<Translation>-0.037500000000000117 0.12275740096754807 0.049999999999999982</Translation>
+</Transform>
+</Instance>
+<Instance name="Rail guide-2" uid="Rail guide-2" entityUid="Rail guide*:*Valor predeterminado">
+<Transform>
+<Rotation>-1.0000000000000002 2.2687374106771657e-16 -2.4147350785597155e-15 -2.4147350785597155e-15 1.7082348202247062e-16 1.0000000000000002 2.2687374106771697e-16 1 -1.7082348202247002e-16</Rotation>
+<Translation>-0.020099999999999847 0.095357400967548051 0.23808122166793294</Translation>
+</Transform>
+</Instance>
+<Instance name="Rail guide-1" uid="Rail guide-1" entityUid="Rail guide*:*Valor predeterminado">
+<Transform>
+<Rotation>-1 2.2687374106771643e-16 -2.4702462297909725e-15 -2.4702462297909729e-15 1.7082348202247054e-16 0.99999999999999989 2.2687374106771692e-16 0.99999999999999989 -1.7082348202246998e-16</Rotation>
+<Translation>0.054100000000000162 0.095357400967548203 0.23808122166793294</Translation>
+</Transform>
+</Instance>
+<Instance name="manopola-1" uid="manopola-1" entityUid="manopola*:*Default">
+<Transform>
+<Rotation>0.9842733449560731 0.17665215087562031 0 0.17665215087562031 -0.9842733449560731 1.122825175818433e-16 0 -1.1615335661451415e-16 -0.99999999999999978</Rotation>
+<Translation>0 -0.011042599032451927 0.31185622166793298</Translation>
+</Transform>
+</Instance>
+<Instance name="Platform bracket-1" uid="Platform bracket-1" entityUid="Platform bracket*:*Valor predeterminado">
+<Transform>
+<Rotation>1 2.2687374106771657e-16 2.3592239273284576e-15 2.3592239273284576e-15 1.7082348202247049e-16 -1 -2.2687374106771687e-16 1 1.708234820224699e-16</Rotation>
+<Translation>-0.055999999999999793 0.075357400967547936 0.24765622166793294</Translation>
+</Transform>
+</Instance>
+<Instance name="remover_container-1" uid="remover_container-1" entityUid="remover_container*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.034000000000000363 0.050000000000000031</Translation>
+</Transform>
+</Instance>
+<Instance name="Rail_remover-1" uid="Rail_remover-1" entityUid="Rail_remover*:*Valor predeterminado">
+<Transform>
+<Rotation>-1 1.4287511306618473e-16 -6.106226635438361e-16 -6.106226635438361e-16 1.2293894191594578e-16 1 1.4287511306618461e-16 1 -1.229389419159457e-16</Rotation>
+<Translation>-0.037000000000000088 0.095357400967548078 0.049999999999999968</Translation>
+</Transform>
+</Instance>
+<Instance name="ZleadScrew_remover-1" uid="ZleadScrew_remover-1" entityUid="ZleadScrew_remover*:*Valor predeterminado">
+<Transform>
+<Rotation>1 0 0 0 0 -1 0 1 0</Rotation>
+<Translation>0 0.10136000000000001 0.050000000000000017</Translation>
+</Transform>
+</Instance>
+<Instance name="Rail_remover-2" uid="Rail_remover-2" entityUid="Rail_remover*:*Valor predeterminado">
+<Transform>
+<Rotation>-1 -2.5220989779055219e-16 -6.6613381477509392e-16 -6.6613381477509392e-16 1.7082348202247015e-16 1 -2.5220989779055195e-16 0.99999999999999989 -1.7082348202247035e-16</Rotation>
+<Translation>0.037000000000000081 0.095357400967548078 0.050000000000000044</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Coincident name="Coincidente32">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Platform bracket-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail guide-1</Uid>
+</InstancePath>
+<Position>0 0.057299999999999907 -0.020000000000000004</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distância5">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail guide-1</Uid>
+</InstancePath>
+<Position>0 0.057299999999999962 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Platform bracket-1</Uid>
+</InstancePath>
+<Position>0.112 0 0.010000000000000009</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincidente34">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Platform bracket-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail guide-2</Uid>
+</InstancePath>
+<Position>0 0.057300000000000018 -0.020000000000000018</Position>
+<Axis>0 0 -1.0000000000000002</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente35">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail guide-1</Uid>
+</InstancePath>
+<Position>0 0.057299999999999962 0</Position>
+<Axis>0 0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail guide-2</Uid>
+</InstancePath>
+<Position>0 0.057300000000000018 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distância6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail guide-2</Uid>
+</InstancePath>
+<Position>0.034000000000000016 0.057300000000000018 0</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Platform bracket-1</Uid>
+</InstancePath>
+<Position>0 0 0.009999999999999995</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric3">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Platform bracket-1</Uid>
+</InstancePath>
+<Position>0.055999999999999994 0 0.086399999999999977</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>manopola-1</Uid>
+</InstancePath>
+<Position>0 0 0.03999999999999998</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident14">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>remover_base-1</Uid>
+</InstancePath>
+<Position>0 0 0.050000000000000003</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>remover_container-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance3">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>remover_base-1</Uid>
+</InstancePath>
+<Position>0 -0.13400000000000001 0.050000000000000003</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>remover_container-1</Uid>
+</InstancePath>
+<Position>-0.11499999999999996 -0.074999999999999983 0.099999999999999992</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident19">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>remover_base-1</Uid>
+</InstancePath>
+<Position>0 0 0.050000000000000003</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_Structure_remover-1</Uid>
+</InstancePath>
+<Position>0.075000000000000011 0 0.0089999999999999941</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric6">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>remover_base-1</Uid>
+</InstancePath>
+<Position>-0.037500000000000019 0.11375740096754815 0.050000000000000003</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Rail_Structure_remover-1</Uid>
+</InstancePath>
+<Position>0 0.40000000000000002 0.009000000000000008</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="Distance4">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_Structure_remover-1</Uid>
+</InstancePath>
+<Position>0.030613970234266208 0.40000000000000002 0</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail plate-1</Uid>
+</InstancePath>
+<Position>0.0090000000000000011 0.0011999999999999789 0</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="Distance5">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_Structure_remover-1</Uid>
+</InstancePath>
+<Position>0.083999999999999991 0.40000000000000008 0.020699999999999982</Position>
+<Axis>1 0 -2.4346996154060448e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail plate-1</Uid>
+</InstancePath>
+<Position>0.092899999999999983 0.0012000000000000344 0.0089999999999999941</Position>
+<Axis>1 0 -7.9757401194336015e-16</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident25">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_Structure_remover-1</Uid>
+</InstancePath>
+<Position>-0.008000000000000014 0.40000000000000002 0.027399999999999994</Position>
+<Axis>2.282530889443166e-16 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_remover-1</Uid>
+</InstancePath>
+<Position>-0.0068500000000000019 0.40000000000000002 0</Position>
+<Axis>-1.2662215153115388e-16 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident26">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_Structure_remover-1</Uid>
+</InstancePath>
+<Position>0.075000000000000011 0.40000000000000008 0.009000000000000008</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_remover-1</Uid>
+</InstancePath>
+<Position>0.0072499999999999926 0.40000000000000002 -0.0095153797484461011</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident27">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_Structure_remover-1</Uid>
+</InstancePath>
+<Position>0.075000000000000011 0.40000000000000008 0.009000000000000008</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_remover-2</Uid>
+</InstancePath>
+<Position>0.0072499999999999995 0.39999999999999991 -0.0095153797484460734</Position>
+<Axis>0 0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident28">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_Structure_remover-1</Uid>
+</InstancePath>
+<Position>0.067799999999999999 0.40000000000000002 0.027399999999999994</Position>
+<Axis>4.5650617788863291e-16 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_remover-2</Uid>
+</InstancePath>
+<Position>-0.006849999999999995 0.39999999999999991 0</Position>
+<Axis>-1.2662215153115381e-16 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric7">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>remover_base-1</Uid>
+</InstancePath>
+<Position>0.037500000000000006 0.11375740096754815 0.050000000000000003</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Rail_Structure_remover-1</Uid>
+</InstancePath>
+<Position>0.075000000000000011 0.40000000000000008 0.009000000000000008</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="Distance6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_remover-2</Uid>
+</InstancePath>
+<Position>-0.0074999999999999928 0.39999999999999991 -0.0095153797484460872</Position>
+<Axis>-1 0 4.8378328418878785e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_Structure_remover-1</Uid>
+</InstancePath>
+<Position>0.083999999999999991 0.40000000000000008 0.020699999999999982</Position>
+<Axis>1 0 -2.4346996154060448e-15</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="Distance7">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_Structure_remover-1</Uid>
+</InstancePath>
+<Position>-0.0090000000000000011 0.40000000000000002 0.020699999999999982</Position>
+<Axis>-1 0 6.0867490385151022e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_remover-1</Uid>
+</InstancePath>
+<Position>0.0074999999999999928 0.40000000000000002 -0.0095153797484461011</Position>
+<Axis>1 0 4.8378328418878785e-16</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident31">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail plate-1</Uid>
+</InstancePath>
+<Position>0.031 0 0.03690000000000003</Position>
+<Axis>0 -0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_Structure_remover-1</Uid>
+</InstancePath>
+<Position>0.075000000000000011 0.40000000000000008 0.009000000000000008</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident32">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail guide-1</Uid>
+</InstancePath>
+<Position>0 0.057299999999999962 0</Position>
+<Axis>0 0 0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_Structure_remover-1</Uid>
+</InstancePath>
+<Position>0.067799999999999999 0.40000000000000002 0.027399999999999994</Position>
+<Axis>4.5650617788863291e-16 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident33">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>remover_base-1</Uid>
+</InstancePath>
+<Position>0 0 0.050000000000000003</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>ZleadScrew_remover-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance8">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>manopola-1</Uid>
+</InstancePath>
+<Position>0 0 0.010000000000000009</Position>
+<Axis>0 0 0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Platform bracket-1</Uid>
+</InstancePath>
+<Position>0.076100000000000001 0.031200000000000006 0.10650000000000001</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric10">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>remover_base-1</Uid>
+</InstancePath>
+<Position>0 0.10136000000000001 0.050000000000000003</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>ZleadScrew_remover-1</Uid>
+</InstancePath>
+<Position>0 0.40000000000000002 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="Distance11">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail guide-1</Uid>
+</InstancePath>
+<Position>0 0.057299999999999962 0</Position>
+<Axis>0 0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Platform bracket-1</Uid>
+</InstancePath>
+<Position>0 0.038150000000000017 0.010000000000000009</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="Distance13">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail guide-1</Uid>
+</InstancePath>
+<Position>0 0.057299999999999962 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Rail_Structure_remover-1</Uid>
+</InstancePath>
+<Position>0.083999999999999991 0.40000000000000008 0.020699999999999982</Position>
+<Axis>1 0 -2.4346996154060448e-15</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="Distance14">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>remover_container-1</Uid>
+</InstancePath>
+<Position>0.11500000000000005 -0.074999999999999983 0.099999999999999992</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>remover_base-1</Uid>
+</InstancePath>
+<Position>0.14399999999999996 0 0.050000000000000003</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Distance>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="Platform bracket" uid="Platform bracket*:*Valor predeterminado" version="205">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Platform bracket.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.14184917731656366</Mass>
+<CenterOfMass>0.055999994391337966 0.017146197350730762 0.035653057506749956</CenterOfMass>
+<Inertia>0.00024954994554946582 0.00029369749754735135 7.2926969580148902e-05 8.6692248600052422e-06 -1.7360957172351781e-11 1.0211346506641091e-12</Inertia>
+</MassProperties>
+<GeometryFile name="Platform bracket_Valor predeterminado_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Rail guide" uid="Rail guide*:*Valor predeterminado" version="119">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Rail guide.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.039040887999999975</Mass>
+<CenterOfMass>0.016999999999999998 0.028649999999999998 -0.01</CenterOfMass>
+<Inertia>1.2066477027833327e-05 5.0568164524799996e-06 1.4517862680633328e-05 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Rail guide_Valor predeterminado_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Rail plate" uid="Rail plate*:*Valor predeterminado" version="115">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Rail plate.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.003631338358556618</Mass>
+<CenterOfMass>0.046449999999999984 0.00059999999999999984 0.017132639161083821</CenterOfMass>
+<Inertia>3.8339818415669372e-07 2.596640586582366e-06 2.2141139236317255e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Rail plate_Valor predeterminado_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Rail_Structure_remover" uid="Rail_Structure_remover*:*Valor predeterminado" version="127">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Rail_Structure_remover.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.64582593551700151</Mass>
+<CenterOfMass>0.037499999656918429 0.20156858118256274 0.012400415281591425</CenterOfMass>
+<Inertia>0.0085382012537204427 0.00067899587090114151 0.009129680570807229 9.5256152612522694e-06 -2.6643784897051596e-12 -2.5788225222587022e-11</Inertia>
+</MassProperties>
+<GeometryFile name="Rail_Structure_remover_Valor predeterminado_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Rail_remover" uid="Rail_remover*:*Valor predeterminado" version="147">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Rail_remover.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.065824373490620355</Mass>
+<CenterOfMass>0 0.19977027625621377 -0.0061153822231658651</CenterOfMass>
+<Inertia>0.0008795299751915873 1.9310193063225181e-06 0.00087968389468390305 -7.3470196023923445e-08 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Rail_remover_Valor predeterminado_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="ZleadScrew_remover" uid="ZleadScrew_remover*:*Valor predeterminado" version="110">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="ZleadScrew_remover.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.016741547250980007</Mass>
+<CenterOfMass>0 0.20000000000000004 0</CenterOfMass>
+<Inertia>0.00022327638982887958 1.1151963162559056e-07 0.00022327638982887958 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="ZleadScrew_remover_Valor predeterminado_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="manopola" uid="manopola*:*Default" version="158">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="manopola.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.013296721870007629</Mass>
+<CenterOfMass>0 0 0.0051476935901381199</CenterOfMass>
+<Inertia>2.2433465093609117e-06 2.2433465093609108e-06 1.5831371056210085e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="manopola_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="remover_base" uid="remover_base*:*Default" version="184">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="remover_base.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>3.7809853686528214</Mass>
+<CenterOfMass>-3.8175786240241854e-06 -0.0022494188844119052 0.025000000000000001</CenterOfMass>
+<Inertia>0.022937308348164799 0.027383372495390024 0.048745270273282813 0 0 1.4034681083513498e-06</Inertia>
+</MassProperties>
+<GeometryFile name="remover_base_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="remover_container" uid="remover_container*:*Default" version="123">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="remover_container.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.81180799999999997</Mass>
+<CenterOfMass>0 0 0.037000906618313692</CenterOfMass>
+<Inertia>0.0033559431246660654 0.0059753376846660659 0.0076616653013333426 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="remover_container_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>

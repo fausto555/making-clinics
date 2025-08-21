@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="08/14/25||11:39:00" using="Simscape Multibody Link Version 7.4" from="SolidWorks 33.3.0"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="remover" uid="remover" version="123">
+<AssemblyFile name="remover.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="remover_container-1" uid="remover_container-1" entityUid="remover_container*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0.025000000000000005</Translation>
+</Transform>
+</Instance>
+<Instance name="remover_platform-1" uid="remover_platform-1" entityUid="remover_platform*:*Default">
+<Transform>
+<Rotation>1 0 0 0 0 -1 0 1 0</Rotation>
+<Translation>0 0.080000000000000016 0.33449999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="manopola-1" uid="manopola-1" entityUid="manopola*:*Default">
+<Transform>
+<Rotation>-0.92227209650159081 -0.38654130440945172 0 -0.38654130440945172 0.92227209650159081 0 0 0 -1</Rotation>
+<Translation>0 -0.0018999999999999573 0.37333053534752109</Translation>
+</Transform>
+</Instance>
+<Instance name="remover_base-1" uid="remover_base-1" grounded="true" entityUid="remover_base*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Coincident name="Coincident1">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>remover_base-1</Uid>
+</InstancePath>
+<Position>-0.11500000000000002 -0.075000000000000011 0.025000000000000001</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>remover_container-1</Uid>
+</InstancePath>
+<Position>-0.11499999999999996 0.075000000000000011 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident2">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>remover_base-1</Uid>
+</InstancePath>
+<Position>-0.11500000000000002 -0.075000000000000011 0.025000000000000001</Position>
+<Axis>0.99999999999999989 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>remover_container-1</Uid>
+</InstancePath>
+<Position>-0.11499999999999996 -0.074999999999999983 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric1">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>remover_base-1</Uid>
+</InstancePath>
+<Position>0.012500000000000001 0.42999999999999999 0.33449999999999996</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>remover_platform-1</Uid>
+</InstancePath>
+<Position>0.012500000000000001 0 0.009999999999999995</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric2">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>remover_base-1</Uid>
+</InstancePath>
+<Position>-0.012500000000000001 0.42999999999999999 0.33449999999999996</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>remover_platform-1</Uid>
+</InstancePath>
+<Position>-0.012500000000000001 0 0.009999999999999995</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident3">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>remover_base-1</Uid>
+</InstancePath>
+<Position>0 0.080000000000000002 0.34999999999999998</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>remover_platform-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric3">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>remover_platform-1</Uid>
+</InstancePath>
+<Position>0 -0.081000000000000016 0.081900000000000001</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>manopola-1</Uid>
+</InstancePath>
+<Position>0 0 0.03999999999999998</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="manopola" uid="manopola*:*Default" version="158">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="manopola.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.013296721870007629</Mass>
+<CenterOfMass>0 0 0.0051476935901381199</CenterOfMass>
+<Inertia>2.2433465093609117e-06 2.2433465093609108e-06 1.5831371056210085e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="manopola_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="remover_base" uid="remover_base*:*Default" version="137">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="remover_base.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1.7278703540569946</Mass>
+<CenterOfMass>0 0.048729703199583717 0.09298086691217422</CenterOfMass>
+<Inertia>0.025956947874034287 0.024315234732899847 0.0099532489924853643 -0.0067820220536052786 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="remover_base_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="remover_container" uid="remover_container*:*Default" version="123">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="remover_container.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.81180799999999997</Mass>
+<CenterOfMass>0 0 0.037000906618313692</CenterOfMass>
+<Inertia>0.0033559431246660654 0.0059753376846660659 0.0076616653013333426 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="remover_container_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="remover_platform" uid="remover_platform*:*Default" version="123">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="remover_platform.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.12352160494784743</Mass>
+<CenterOfMass>0 0 0.050456496733493353</CenterOfMass>
+<Inertia>0.00011627125720133732 0.00012310961409279971 2.6589755591874939e-05 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="remover_platform_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
